@@ -272,12 +272,6 @@ figcaption {
     border-radius: 8px;
 }
 
-/* margenes iguales para todas las secciones */
-.centro,
-.actividades {
-    margin: 30px 40px;
-    padding: 25px;
-}
 
 /* citas */
 
